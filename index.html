@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Hantar Lembah Klang</title>
+<meta name="claude:search" content="Landing page servis penghantaran orang dan barang di seluruh Lembah Klang, beralamat di Puchong, Selangor. Pelawat mengira anggaran tambang ala e-hailing dan menempah terus melalui WhatsApp, 24 jam. Reka bentuk kuning papan tanda jalan dengan foto trafik malam.">
+<meta name="description" content="Servis hantar orang dan barang di seluruh Lembah Klang. Tambang ala e-hailing, tempahan WhatsApp 24 jam: 016-650 1603.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--y:#ffd100;--ink:#17150f;--red:#c8201a;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--y);color:var(--ink);font:17px/1.55 Overpass,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:23px;line-height:1.2}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border-radius:8px;background:var(--red);color:#fff;font-weight:800;text-decoration:none}
+.btn:hover{background:#a51712}
+.btn svg{width:22px;height:22px;flex:none}
+
+header.band{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:24px;background:var(--y);padding-block:8px}
+header b{font-size:21px;font-weight:800;margin-right:auto}
+header a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+header a:hover{text-decoration:underline}
+
+.hero img{width:100%;height:clamp(230px,46vh,480px);object-fit:cover;object-position:50% 22%}
+.hero .band{display:grid;grid-template-columns:3fr 2fr;gap:24px 56px;align-items:end;padding-block:clamp(28px,4vw,48px)}
+.hero p{margin-bottom:20px;max-width:46ch}
+
+.white{background:var(--w)}
+.area{margin-top:14px;max-width:62ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
+.two img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:18px}
+.two p{margin-top:6px;max-width:52ch}
+
+.fare{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px;align-items:start}
+.rates{margin:28px 0;padding:0;list-style:none;border-top:2px solid}
+.rates li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid}
+.rates b{font-size:20px;white-space:nowrap}
+.note{font-size:15px;max-width:60ch}
+form{background:var(--w);border-radius:12px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+input,select{width:100%;min-height:48px;padding:8px 12px;border:1.5px solid #6b6656;border-radius:6px;background:#fff;color:var(--ink);font:400 16px/1.3 Overpass,Arial,sans-serif}
+.total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:2px solid;padding-top:14px}
+output{font-size:clamp(36px,5vw,48px);font-weight:800;line-height:1}
+#err{color:var(--red);font-weight:600}
+#err:empty{display:none}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:32px 0 0;padding:0;list-style:none}
+.steps li{border-top:6px solid var(--y);padding-top:16px}
+.steps p{margin-top:6px}
+
+footer{background:var(--ink);color:#fff;display:grid;grid-template-columns:3fr 2fr;gap:32px 56px;align-items:end}
+footer a:not(.btn){display:inline-block;padding-block:8px}
+footer h2{margin-bottom:22px}
+footer .note{grid-column:1/-1;color:#cfcabb}
+footer :focus-visible{outline-color:var(--y)}
+
+@media(max-width:760px){
+  .hero .band,.two,.fare,.steps,footer{grid-template-columns:minmax(0,1fr)}
+  header.band{gap:12px;white-space:nowrap}
+  header b{font-size:18px}
+  header a{font-size:16px}
+  .hero img{height:270px}
+  header .opt{display:none}
+}
+@media(max-width:420px){form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.4-4.6A9 9 0 1 1 7.8 19.7z"/><path fill="currentColor" d="M8.6 7.2c.5-.4 1-.3 1.300.3l.6 1.400c.2.4 0 .8-.6 1.400.7 1.400 1.700 2.400 3.200 3.100.6-.8 1-.9 1.400-.7l1.500.8c.5.3.5.8.1 1.400-1 1.500-3 1.300-5.200-.1-2.600-1.700-4.600-5.200-2.300-7.600z"/></symbol></svg>
+
+<header class="band">
+  <b>Hantar Lembah Klang</b>
+  <a class="opt" href="#servis">Servis</a>
+  <a class="opt" href="#cara">Cara tempah</a>
+  <a href="#tambang">Kira tambang</a>
+</header>
+
+<main>
+<section class="hero">
+  <img src="img/hero.jpg" width="1600" height="825" alt="Kereta dan motosikal berhenti di lampu isyarat pada waktu malam di Kuala Lumpur">
+  <div class="band">
+    <h1>Hantar orang dan barang di seluruh Lembah Klang, 24 jam sehari</h1>
+    <div>
+      <p>Tambang ala e-hailing. Tempah terus di WhatsApp, tak perlu muat turun aplikasi.</p>
+      <a class="btn" href="https://wa.me/60166501603?text=Hai%2C%20saya%20nak%20tempah%20servis%20penghantaran." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp 016-650 1603</a>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="servis">
+  <h2>Apa yang kami hantar</h2>
+  <p class="area">Kami ambil dan hantar di Kuala Lumpur, Petaling Jaya, Subang Jaya, Puchong, Shah Alam, Klang, Kajang, Ampang, Gombak dan kawasan lain di Lembah Klang.</p>
+  <div class="two">
+    <article>
+      <img src="img/penumpang.jpg" loading="lazy" alt="Penumpang tersenyum di tempat duduk belakang kereta">
+      <h3>Hantar orang</h3>
+      <p>Ke tempat kerja, lapangan terbang, hospital, stesen LRT atau balik rumah lewat malam.</p>
+    </article>
+    <article>
+      <img src="img/barang.jpg" loading="lazy" alt="Penghantar berbaju merah menyusun kotak ke dalam kenderaan">
+      <h3>Hantar barang</h3>
+      <p>Dokumen, bungkusan, hadiah atau barang tertinggal. Diambil dan dihantar terus ke alamat penerima.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band fare" id="tambang">
+  <div>
+    <h2>Kira tambang sebelum tempah</h2>
+    <ul class="rates" id="rates"></ul>
+    <p class="note">Anggaran ini ikut struktur kadar GrabCar Lembah Klang yang dilaporkan pada Januari 2023. Tol, parkir dan waktu puncak belum termasuk. Harga muktamad disahkan di WhatsApp sebelum bertolak.</p>
+  </div>
+  <form id="f" novalidate>
+    <label>Servis<select id="servis-jenis"><option>Hantar orang</option><option>Hantar barang</option></select></label>
+    <label>Bila<input id="bila" type="datetime-local"></label>
+    <label class="full">Ambil di<input id="ambil" autocomplete="street-address" placeholder="Contoh: Seksyen 7, Shah Alam"></label>
+    <label class="full">Hantar ke<input id="ke" placeholder="Contoh: KL Sentral"></label>
+    <label>Jarak (km)<input id="km" type="number" inputmode="decimal" min="1" max="1000" step="any" value="20"></label>
+    <label>Masa perjalanan (minit)<input id="min" type="number" inputmode="numeric" min="1" max="1440" step="any" value="30"></label>
+    <p class="full note">Semak jarak dan masa di Google Maps. Biarkan &ldquo;Bila&rdquo; kosong untuk tempahan segera.</p>
+    <div class="full total"><b>Anggaran tambang</b><output id="total" for="km min"></output></div>
+    <p class="full" id="err" role="alert"></p>
+    <a class="btn full" id="go" href="https://wa.me/60166501603" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Tempah di WhatsApp</a>
+  </form>
+</section>
+
+<section class="band white" id="cara">
+  <h2>Tiga langkah untuk tempah</h2>
+  <ol class="steps">
+    <li><h3>Isi perjalanan</h3><p>Masukkan tempat ambil, destinasi dan jarak dalam borang di atas.</p></li>
+    <li><h3>Hantar WhatsApp</h3><p>Butiran tempahan ditulis siap. Anda cuma tekan hantar.</p></li>
+    <li><h3>Sahkan dan bertolak</h3><p>Kami sahkan harga dan masa, kemudian datang ambil.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="band">
+  <div>
+    <h2>Perlu dihantar sekarang?</h2>
+    <a class="btn" href="https://wa.me/60166501603" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp 016-650 1603</a>
+  </div>
+  <address style="font-style:normal">
+    Servis seluruh Lembah Klang<br>
+    Alamat: <a href="https://www.google.com/maps/search/?api=1&amp;query=Puchong%2C%20Selangor" target="_blank" rel="noopener">Puchong, Selangor</a><br>
+    Tempahan dibuka 24 jam, setiap hari
+  </address>
+  <p class="note">Servis bebas, tiada kaitan dengan Grab. Foto: Pexels.</p>
+</footer>
+
+<script>
+{
+  // Ubah kadar (RM) di sini sahaja.
+  const KADAR = { asas: 2, km: 0.25, minit: 0.43, minimum: 5 };
+  const WA = '60166501603';
+
+  const $ = id => document.getElementById(id);
+  const rm = n => 'RM' + n.toFixed(2);
+  const tambang = (km, minit) => Math.max(KADAR.minimum, KADAR.asas + km * KADAR.km + minit * KADAR.minit);
+  console.assert(tambang(1, 1) === 5 && rm(tambang(20, 30)) === 'RM19.90' || KADAR.km !== 0.25, 'Kiraan tambang salah');
+
+  $('rates').innerHTML = [['Tambang asas', KADAR.asas], ['Setiap kilometer', KADAR.km], ['Setiap minit', KADAR.minit], ['Tambang minimum', KADAR.minimum]]
+    .map(([n, v]) => `<li><span>${n}</span><b>${rm(v)}</b></li>`).join('');
+
+  const ids = ['servis-jenis', 'bila', 'ambil', 'ke', 'km', 'min'];
+  const kira = () => {
+    const km = $('km').valueAsNumber, minit = $('min').valueAsNumber;
+    const ok = $('km').checkValidity() && $('min').checkValidity() && km > 0 && minit > 0;
+    const harga = ok ? rm(tambang(km, minit)) : '';
+    $('total').textContent = harga || '–';
+    const bila = $('bila').value ? new Date($('bila').value).toLocaleString('ms-MY', { dateStyle: 'medium', timeStyle: 'short' }) : 'Sekarang';
+    $('go').href = `https://wa.me/${WA}?text=` + encodeURIComponent(
+      `Hai, saya nak tempah.\nServis: ${$('servis-jenis').value}\nAmbil di: ${$('ambil').value.trim()}\nHantar ke: ${$('ke').value.trim()}\nBila: ${bila}\nJarak: ${km} km, ${minit} minit\nAnggaran tambang: ${harga}`);
+    return ok;
+  };
+  const semak = e => {
+    const ok = kira();
+    const kosong = ['ambil', 'ke'].find(i => !$(i).value.trim());
+    $('err').textContent = kosong ? 'Isi tempat ambil dan destinasi dahulu.' : ok ? '' : 'Semak jarak dan masa perjalanan.';
+    if (kosong || !ok) { e.preventDefault(); $(kosong || ($('km').checkValidity() ? 'min' : 'km')).focus(); }
+  };
+  $('f').addEventListener('input', () => { $('err').textContent = ''; kira(); });
+  $('f').addEventListener('submit', e => { e.preventDefault(); $('go').click(); });
+  $('go').addEventListener('click', semak);
+  kira();
+
+  // Kekalkan isian borang apabila versi baharu artifact diterbitkan.
+  const hot = window.claude?.hot;
+  hot?.snapshot?.(() => ids.map(i => $(i).value));
+  hot?.ready?.(d => { if (Array.isArray(d)) { ids.forEach((i, n) => { $(i).value = d[n]; }); kira(); } });
+}
+</script>
+</body>
+</html>
